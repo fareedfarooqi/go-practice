@@ -1,0 +1,21 @@
+# Go
+bin/
+*.exe
+*.test
+*.out
+vendor/
+
+# Secrets/env
+.env
+.env.*
+*.pem
+*.key
+*.crt
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
+
+# Logs
+*.log
